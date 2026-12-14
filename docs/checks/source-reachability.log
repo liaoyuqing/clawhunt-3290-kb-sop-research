@@ -1,0 +1,31 @@
+command: python -m sopkit sources-probe --timeout 25.0
+run_at: 2026-12-14T09:58:28+08:00
+note: 逐条请求官方页面，记录 HTTP 状态与耗时；非 200 表示需要人工复核链接是否迁移。
+
+id	tool	status	elapsed	url
+N1	Notion	200	3.27s	https://www.notion.com/help/sharing-and-permissions
+N2	Notion	200	3.13s	https://www.notion.com/help/intro-to-teamspaces
+N3	Notion	200	3.97s	https://www.notion.com/help/search
+N4	Notion	200	3.78s	https://www.notion.com/help/guides/understanding-how-q-and-a-finds-answers-can-help-you-get-better-results
+N5	Notion	200	4.10s	https://www.notion.com/help/intro-to-databases
+N6	Notion	200	3.52s	https://www.notion.com/help/duplicate-delete-and-restore-content
+N7	Notion	200	3.08s	https://www.notion.com/templates
+F1	飞书知识库	200	0.34s	https://www.feishu.cn/hc/zh-CN/articles/821998241087-快速了解知识库权限
+F2	飞书知识库	200	0.41s	https://www.feishu.cn/hc/zh-CN/articles/582922484818-成员快速上手飞书知识库
+F3	飞书知识库	200	0.41s	https://www.feishu.cn/hc/zh-CN/articles/360049067526-用链接分享云文档
+F4	飞书知识库	200	0.28s	https://www.feishu.cn/hc/zh-CN/articles/961189047591-知识问答安全说明
+F5	飞书知识库	200	0.27s	https://www.feishu.cn/content/article/7594399781179395261
+F6	飞书知识库	200	0.30s	https://www.feishu.cn/hc/zh-CN/articles/918479526636-使用我的文档库
+F7	飞书知识库	200	0.21s	https://www.feishu.cn/hc/zh-CN/articles/328843312369-对外分享知识库整体
+C1	Confluence	200	1.25s	https://support.atlassian.com/confluence-cloud/docs/what-are-confluence-cloud-permissions-and-restrictions/
+C2	Confluence	200	1.07s	https://support.atlassian.com/confluence-cloud/docs/add-or-remove-page-restrictions/
+C3	Confluence	200	1.67s	https://support.atlassian.com/confluence-cloud/docs/manage-permissions-on-the-space-level/
+C4	Confluence	200	1.19s	https://support.atlassian.com/confluence-cloud/docs/share-content-externally-with-public-links/
+C5	Confluence	200	1.60s	https://support.atlassian.com/confluence-cloud/docs/search-for-answers-using-atlassian-intelligence/
+C6	Confluence	200	1.14s	https://support.atlassian.com/confluence-cloud/docs/get-started-with-confluence-databases/
+C7	Confluence	200	1.19s	https://support.atlassian.com/confluence-cloud/docs/create-a-template/
+C8	Confluence	200	1.08s	https://support.atlassian.com/confluence-cloud/docs/use-labels-to-organize-your-content/
+C9	Confluence	200	1.24s	https://support.atlassian.com/confluence-cloud/docs/request-and-manage-approvals-in-confluence/
+N8	Notion	200	3.11s	https://www.notion.com/help/guides/assign-custom-database-permissions
+
+reachable: 24/24

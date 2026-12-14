@@ -1,0 +1,23 @@
+command: python -m sopkit check
+sopkit: 1.0.0
+python: 3.11.9 (Windows-10-10.0.26300-SP0)
+data-sha256: 418a577f09d11dc6
+AC4 公开来源登记与可借鉴点
+
+PASS  公开来源数量                                        实测=24 条  要求=>= 8 条
+PASS  编号唯一                                          实测=24 个  要求=与条数一致
+PASS  每条有可解析的访问日期                                   实测=24/24  要求=ISO 日期
+PASS  访问日期不在未来                                      实测=24/24  要求=全部
+PASS  全部使用 https 链接                                 实测=24/24  要求=全部
+PASS  链接不重复                                         实测=0 个重复  要求=0
+PASS  链接来自官方域名                                      实测=24/24  要求=notion.com/feishu.cn/support.atlassian.com
+PASS  每款工具至少 2 条来源                                  实测=Notion:8、飞书知识库:7、Confluence:9  要求=每款 >= 2  不足:
+PASS  每条登记支持的事实点                                    实测=24/24  要求=全部
+PASS  可借鉴点数量                                        实测=7 条  要求=>= 5 条
+PASS  可借鉴点证据可解析                                     实测=7/7  要求=全部
+PASS  不适用点数量                                        实测=4 条  要求=>= 3 条
+PASS  矩阵引用编号全部可解析                                   实测=12/12  要求=全部
+PASS  CSV 行数与登记一致                                   实测=24 行数据  要求=24 行
+PASS  CSV 表头含访问日期                                   实测=id  要求=含 accessed_on
+
+RESULT: PASS (15/15)

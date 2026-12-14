@@ -1,0 +1,25 @@
+id,tool,publisher,title,kind,url,accessed_on,used_for,claims
+N1,Notion,Notion Help Center,Sharing & permissions settings in Notion,官方帮助中心,https://www.notion.com/help/sharing-and-permissions,2026-12-14,空间与页面级权限、继承与例外、对外链接、只读与可编辑档位,子页面默认继承父页面的权限，可在子页面单独调整；同一用户存在多份授权时按更宽的一档生效；通用访问可设为仅受邀、工作区成员或任何持链接者，公开链接可设置过期时间；管理员可关闭站点发布与公开链接
+N2,Notion,Notion Help Center,Intro to teamspaces in Notion,官方帮助中心,https://www.notion.com/help/intro-to-teamspaces,2026-12-14,工作区—团队空间—页面三级容器与空间默认权限,工作区之下用团队空间为部门划分内容边界；团队空间可设默认权限，作用于空间内新建页面
+N3,Notion,Notion Help Center,Search for pages & content in Notion,官方帮助中心,https://www.notion.com/help/search,2026-12-14,检索方式：全文、筛选、排序、团队空间维度,支持全文检索与按标题、创建人、团队空间、日期筛选；结果可按最近编辑、创建时间等方式排序
+N4,Notion,Notion Help Center,Understanding how Q&A finds answers,官方帮助中心,https://www.notion.com/help/guides/understanding-how-q-and-a-finds-answers-can-help-you-get-better-results,2026-12-14,AI 问答的检索范围、来源引用与权限边界,问答在用户有权访问的页面范围内检索；回答可能附带页面链接，供用户回到原文核对
+N5,Notion,Notion Help Center,Intro to databases in Notion,官方帮助中心,https://www.notion.com/help/intro-to-databases,2026-12-14,数据库式页面的属性与视图机制,数据库页面由属性描述条目、由视图呈现同一批数据
+N6,Notion,Notion Help Center,"Duplicate, delete & restore content in Notion",官方帮助中心,https://www.notion.com/help/duplicate-delete-and-restore-content,2026-12-14,版本历史、保留期限与恢复,页面版本历史按套餐保留 7 天、30 天、90 天或无限期；查看版本历史需至少可编辑权限，可查看差异并恢复历史版本
+N7,Notion,Notion,Notion 官方模板库,官方模板库,https://www.notion.com/templates,2026-12-14,模板库的组织方式与套用方式,官方模板库按场景与团队分类，可复制模板到工作区后编辑
+F1,飞书知识库,飞书帮助中心,快速了解知识库权限,官方帮助中心,https://www.feishu.cn/hc/zh-CN/articles/821998241087-快速了解知识库权限,2026-12-14,知识库三层权限模型与成员角色,知识库权限受企业云文档整体权限、知识库安全设置、单页面权限三个层面影响；知识库成员区分管理员、可编辑、可阅读
+F2,飞书知识库,飞书帮助中心,成员快速上手飞书知识库,官方帮助中心,https://www.feishu.cn/hc/zh-CN/articles/582922484818-成员快速上手飞书知识库,2026-12-14,知识库目录、可见范围与成员操作,成员在知识库首页看到的是自己有权限访问的知识库；使用知识库功能时同时受企业云文档权限、知识库安全设置、单页面权限限制
+F3,飞书知识库,飞书帮助中心,用链接分享云文档,官方帮助中心,https://www.feishu.cn/hc/zh-CN/articles/360049067526-用链接分享云文档,2026-12-14,对外分享：链接范围与阅读/编辑/管理档位,链接分享可选组织内或互联网范围；链接权限区分可阅读、可编辑、可管理
+F4,飞书知识库,飞书帮助中心,知识问答安全说明,官方帮助中心,https://www.feishu.cn/hc/zh-CN/articles/961189047591-知识问答安全说明,2026-12-14,AI 问答的数据范围与权限边界声明,官方安全说明单列知识问答的数据范围与权限边界
+F5,飞书知识库,飞书官网,飞书知识问答入门,官方产品文章,https://www.feishu.cn/content/article/7594399781179395261,2026-12-14,AI 问答的知识范围、来源追溯与作答方式,问答在用户有权限访问的消息、文档、知识库、文件范围内作答；回答中的信息都标明出处，可点击追溯原文
+F6,飞书知识库,飞书帮助中心,使用我的文档库（知识库与云盘对比）,官方帮助中心,https://www.feishu.cn/hc/zh-CN/articles/918479526636-使用我的文档库,2026-12-14,子页面继承与权限上限（不能超出父级范围）,知识库子页面默认继承父级页面的协作者与链接分享范围；子页面权限设置不能超出父级页面允许的范围
+F7,飞书知识库,飞书帮助中心,对外分享知识库整体,官方帮助中心,https://www.feishu.cn/hc/zh-CN/articles/328843312369-对外分享知识库整体,2026-12-14,知识库整体对外分享与未登录访问,外部用户可通过链接在未登录时查看分享的知识库；登录后可搜索关键词定位内容
+C1,Confluence,Atlassian Support,Confluence permissions structure,官方帮助中心,https://support.atlassian.com/confluence-cloud/docs/what-are-confluence-cloud-permissions-and-restrictions/,2026-12-14,全局/空间/内容三层权限与链接可见性,权限分全局权限、空间权限、内容限制三层；内容默认开放，可对查看或编辑单独设为受限；空间管理员能看到受限内容清单并解除限制
+C2,Confluence,Atlassian Support,Change who can find content and what they can do with it,官方帮助中心,https://support.atlassian.com/confluence-cloud/docs/add-or-remove-page-restrictions/,2026-12-14,页面级限制、继承规则与通用访问状态,查看限制会向下继承到子内容，编辑限制不继承；通用访问分为开放（可编辑/可查看）与受限两种状态；空间级编辑权限仍会限制该空间内的全部内容
+C3,Confluence,Atlassian Support,Manage permissions at the space level,官方帮助中心,https://support.atlassian.com/confluence-cloud/docs/manage-permissions-on-the-space-level/,2026-12-14,空间级授权对象与匿名访问,空间权限按用户或组授予查看、添加、编辑、删除等动作；空间可对匿名访问开放，取决于站点设置
+C4,Confluence,Atlassian Support,Share content externally with public links,官方帮助中心,https://support.atlassian.com/confluence-cloud/docs/share-content-externally-with-public-links/,2026-12-14,对外公开链接与站点级开关,可把内容以公开链接分享给未登录的访问者；站点管理员可统一管控公开链接与匿名访问开关
+C5,Confluence,Atlassian Support,Search for answers using Rovo,官方帮助中心,https://support.atlassian.com/confluence-cloud/docs/search-for-answers-using-atlassian-intelligence/,2026-12-14,AI 问答的作答范围、权限约束与来源,Rovo 只基于当前站点内用户本人有权访问的内容作答，并在检索时遵守内容限制；回答附带可点击的来源链接，供核对
+C6,Confluence,Atlassian Support,Get started with Confluence databases,官方帮助中心,https://support.atlassian.com/confluence-cloud/docs/get-started-with-confluence-databases/,2026-12-14,数据库式页面的字段与视图,数据库页面用字段描述条目，可切换多种视图；数据库结构可锁定，避免被随意改动
+C7,Confluence,Atlassian Support,Create a template,官方帮助中心,https://support.atlassian.com/confluence-cloud/docs/create-a-template/,2026-12-14,空间模板与从模板创建页面,空间可自建模板，供成员从模板新建页面
+C8,Confluence,Atlassian Support,Use labels to organize your content,官方帮助中心,https://support.atlassian.com/confluence-cloud/docs/use-labels-to-organize-your-content/,2026-12-14,标签分类与按标签检索,用标签给内容分类，并可按标签筛选与检索
+C9,Confluence,Atlassian Support,Request and manage approvals in Confluence,官方帮助中心,https://support.atlassian.com/confluence-cloud/docs/request-and-manage-approvals-in-confluence/,2026-12-14,审批发布机制,内容可发起审批请求，由指定审批人通过或拒绝
+N8,Notion,Notion Help Center,Assign custom database permissions,官方帮助中心,https://www.notion.com/help/guides/assign-custom-database-permissions,2026-12-14,数据库权限档位：结构权限与内容权限分离,新增「可编辑内容」档，允许编辑数据库条目但禁止改动视图、筛选、属性名与属性类型

@@ -1,0 +1,24 @@
+command: python -m sopkit check
+sopkit: 1.0.0
+python: 3.11.9 (Windows-10-10.0.26300-SP0)
+data-sha256: 418a577f09d11dc6
+SYNC 生成文档与数据一致
+
+PASS  与数据一致：permission-model.md                     实测=一致  要求=与渲染结果一致
+PASS  UTF-8 无 BOM：permission-model.md               实测=无 BOM  要求=无 BOM
+PASS  与数据一致：permission-matrix.csv                   实测=一致  要求=与渲染结果一致
+PASS  UTF-8 无 BOM：permission-matrix.csv             实测=无 BOM  要求=无 BOM
+PASS  与数据一致：sop-standard-structure.md               实测=一致  要求=与渲染结果一致
+PASS  UTF-8 无 BOM：sop-standard-structure.md         实测=无 BOM  要求=无 BOM
+PASS  与数据一致：sop-example.md                          实测=一致  要求=与渲染结果一致
+PASS  UTF-8 无 BOM：sop-example.md                    实测=无 BOM  要求=无 BOM
+PASS  与数据一致：ai-qa-mechanism.md                      实测=一致  要求=与渲染结果一致
+PASS  UTF-8 无 BOM：ai-qa-mechanism.md                实测=无 BOM  要求=无 BOM
+PASS  与数据一致：sources.md                              实测=一致  要求=与渲染结果一致
+PASS  UTF-8 无 BOM：sources.md                        实测=无 BOM  要求=无 BOM
+PASS  与数据一致：sources.csv                             实测=一致  要求=与渲染结果一致
+PASS  UTF-8 无 BOM：sources.csv                       实测=无 BOM  要求=无 BOM
+PASS  与数据一致：borrowable-points.md                    实测=一致  要求=与渲染结果一致
+PASS  UTF-8 无 BOM：borrowable-points.md              实测=无 BOM  要求=无 BOM
+
+RESULT: PASS (16/16)

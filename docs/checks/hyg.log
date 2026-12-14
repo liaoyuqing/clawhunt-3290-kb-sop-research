@@ -1,0 +1,10 @@
+command: python -m sopkit check
+sopkit: 1.0.0
+python: 3.11.9 (Windows-10-10.0.26300-SP0)
+data-sha256: 418a577f09d11dc6
+HYG 仓库卫生（无本机路径/内网地址/裸 IP）
+
+PASS  扫描文件数                                         实测=32 个  要求=> 0
+PASS  未出现本机路径/内网地址/裸 IP                             实测=0 处  要求=0 处
+
+RESULT: PASS (2/2)

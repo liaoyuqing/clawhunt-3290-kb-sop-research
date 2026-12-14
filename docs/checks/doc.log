@@ -1,0 +1,24 @@
+command: python -m sopkit check
+sopkit: 1.0.0
+python: 3.11.9 (Windows-10-10.0.26300-SP0)
+data-sha256: 418a577f09d11dc6
+DOC 备忘录与交付文档完整性
+
+PASS  研究备忘录存在                                       实测=memo.md  要求=docs/memo.md
+PASS  备忘录字数                                         实测=3145 字  要求=3000-5000 字
+PASS  备忘录五段齐全                                       实测=5/5  要求=全部  缺:
+PASS  备忘录声明来源访问日期                                   实测=含 2026-12-14  要求=含访问日期
+PASS  README 存在                                     实测=README.md  要求=README.md
+PASS  README 含渲染命令                                  实测=命中  要求=命中
+PASS  README 含自检命令                                  实测=命中  要求=命中
+PASS  README 含测试命令                                  实测=命中  要求=命中
+PASS  生成文件存在：permission-model.md                    实测=存在  要求=存在
+PASS  生成文件存在：permission-matrix.csv                  实测=存在  要求=存在
+PASS  生成文件存在：sop-standard-structure.md              实测=存在  要求=存在
+PASS  生成文件存在：sop-example.md                         实测=存在  要求=存在
+PASS  生成文件存在：ai-qa-mechanism.md                     实测=存在  要求=存在
+PASS  生成文件存在：sources.md                             实测=存在  要求=存在
+PASS  生成文件存在：sources.csv                            实测=存在  要求=存在
+PASS  生成文件存在：borrowable-points.md                   实测=存在  要求=存在
+
+RESULT: PASS (16/16)

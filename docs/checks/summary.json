@@ -1,0 +1,699 @@
+{
+  "command": "python -m sopkit check",
+  "sopkit": "1.0.0",
+  "python": "3.11.9",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "total": 86,
+  "passed": 86,
+  "failed": 0,
+  "results": [
+    {
+      "group": "AC1",
+      "name": "章节数量",
+      "passed": true,
+      "measured": "8 章",
+      "required": ">= 7 章",
+      "detail": ""
+    },
+    {
+      "group": "AC1",
+      "name": "序号从 1 连续递增",
+      "passed": true,
+      "measured": "[1, 2, 3, 4, 5, 6, 7, 8]",
+      "required": "1..N",
+      "detail": ""
+    },
+    {
+      "group": "AC1",
+      "name": "章节标题唯一",
+      "passed": true,
+      "measured": "8 个",
+      "required": "与章节数一致",
+      "detail": ""
+    },
+    {
+      "group": "AC1",
+      "name": "每章有用途说明（>=30 字）",
+      "passed": true,
+      "measured": "8/8",
+      "required": "全部",
+      "detail": ""
+    },
+    {
+      "group": "AC1",
+      "name": "每章列出应写明内容（>=2 项）",
+      "passed": true,
+      "measured": "8/8",
+      "required": "全部",
+      "detail": ""
+    },
+    {
+      "group": "AC1",
+      "name": "每章有虚构示例（>=50 字）",
+      "passed": true,
+      "measured": "8/8",
+      "required": "全部",
+      "detail": ""
+    },
+    {
+      "group": "AC1",
+      "name": "示例显式标注虚构",
+      "passed": true,
+      "measured": "8/8",
+      "required": "全部",
+      "detail": ""
+    },
+    {
+      "group": "AC1",
+      "name": "完整示例每章有正文（>=40 字）",
+      "passed": true,
+      "measured": "8/8",
+      "required": "全部",
+      "detail": ""
+    },
+    {
+      "group": "AC1",
+      "name": "每章映射到系统字段",
+      "passed": true,
+      "measured": "8/8",
+      "required": "全部",
+      "detail": "缺:"
+    },
+    {
+      "group": "AC1",
+      "name": "参考稿覆盖全部章节",
+      "passed": true,
+      "measured": "8/8",
+      "required": "全部",
+      "detail": "缺:"
+    },
+    {
+      "group": "AC1",
+      "name": "示例文档覆盖全部章节正文",
+      "passed": true,
+      "measured": "8/8",
+      "required": "全部",
+      "detail": "缺:"
+    },
+    {
+      "group": "AC2",
+      "name": "工具数量",
+      "passed": true,
+      "measured": "3",
+      "required": "3",
+      "detail": ""
+    },
+    {
+      "group": "AC2",
+      "name": "维度数量",
+      "passed": true,
+      "measured": "5",
+      "required": "5",
+      "detail": ""
+    },
+    {
+      "group": "AC2",
+      "name": "五个指定维度齐全",
+      "passed": true,
+      "measured": "只读与可编辑、对外分享、空间级、继承与例外、页面级",
+      "required": "只读与可编辑、对外分享、空间级、继承与例外、页面级",
+      "detail": ""
+    },
+    {
+      "group": "AC2",
+      "name": "3×5 单元格全部填写",
+      "passed": true,
+      "measured": "15/15",
+      "required": "15/15",
+      "detail": "缺:"
+    },
+    {
+      "group": "AC2",
+      "name": "判断取值合法",
+      "passed": true,
+      "measured": "0 处非法",
+      "required": "0",
+      "detail": ""
+    },
+    {
+      "group": "AC2",
+      "name": "每格要点 >= 40 字",
+      "passed": true,
+      "measured": "15/15",
+      "required": "15/15",
+      "detail": ""
+    },
+    {
+      "group": "AC2",
+      "name": "每格给出权限档位",
+      "passed": true,
+      "measured": "15/15",
+      "required": "15/15",
+      "detail": ""
+    },
+    {
+      "group": "AC2",
+      "name": "每格来源可在登记表解析",
+      "passed": true,
+      "measured": "15/15",
+      "required": "15/15",
+      "detail": ""
+    },
+    {
+      "group": "AC2",
+      "name": "每格标注限制或坑",
+      "passed": true,
+      "measured": "15/15",
+      "required": "15/15",
+      "detail": ""
+    },
+    {
+      "group": "AC2",
+      "name": "对比文档覆盖工具与维度",
+      "passed": true,
+      "measured": "8/8",
+      "required": "全部",
+      "detail": "缺:"
+    },
+    {
+      "group": "AC2",
+      "name": "文档声明覆盖数",
+      "passed": true,
+      "measured": "含 15 / 15",
+      "required": "含 15 / 15",
+      "detail": ""
+    },
+    {
+      "group": "AC2",
+      "name": "CSV 覆盖 15 格",
+      "passed": true,
+      "measured": "15 行数据",
+      "required": "15 行数据",
+      "detail": "含表头与 15 行"
+    },
+    {
+      "group": "AC3",
+      "name": "工具数量",
+      "passed": true,
+      "measured": "3",
+      "required": "3",
+      "detail": ""
+    },
+    {
+      "group": "AC3",
+      "name": "是否引用来源有明确取值",
+      "passed": true,
+      "measured": "3/3",
+      "required": "全部",
+      "detail": ""
+    },
+    {
+      "group": "AC3",
+      "name": "是否引用来源说明 >= 30 字",
+      "passed": true,
+      "measured": "3/3",
+      "required": "全部",
+      "detail": ""
+    },
+    {
+      "group": "AC3",
+      "name": "是否引用来源来源可解析",
+      "passed": true,
+      "measured": "3/3",
+      "required": "全部",
+      "detail": ""
+    },
+    {
+      "group": "AC3",
+      "name": "是否遵守页面权限有明确取值",
+      "passed": true,
+      "measured": "3/3",
+      "required": "全部",
+      "detail": ""
+    },
+    {
+      "group": "AC3",
+      "name": "是否遵守页面权限说明 >= 30 字",
+      "passed": true,
+      "measured": "3/3",
+      "required": "全部",
+      "detail": ""
+    },
+    {
+      "group": "AC3",
+      "name": "是否遵守页面权限来源可解析",
+      "passed": true,
+      "measured": "3/3",
+      "required": "全部",
+      "detail": ""
+    },
+    {
+      "group": "AC3",
+      "name": "每个工具给出机制说明",
+      "passed": true,
+      "measured": "3/3",
+      "required": "全部",
+      "detail": ""
+    },
+    {
+      "group": "AC3",
+      "name": "每个工具给出能力边界",
+      "passed": true,
+      "measured": "3/3",
+      "required": "全部",
+      "detail": ""
+    },
+    {
+      "group": "AC3",
+      "name": "文档含来源引用结论表头",
+      "passed": true,
+      "measured": "命中",
+      "required": "命中",
+      "detail": ""
+    },
+    {
+      "group": "AC3",
+      "name": "文档含权限遵守结论表头",
+      "passed": true,
+      "measured": "命中",
+      "required": "命中",
+      "detail": ""
+    },
+    {
+      "group": "AC3",
+      "name": "文档含三款工具",
+      "passed": true,
+      "measured": "命中",
+      "required": "命中",
+      "detail": ""
+    },
+    {
+      "group": "AC3",
+      "name": "文档含逐工具机制",
+      "passed": true,
+      "measured": "命中",
+      "required": "命中",
+      "detail": ""
+    },
+    {
+      "group": "AC3",
+      "name": "文档含本项目建设要求",
+      "passed": true,
+      "measured": "命中",
+      "required": "命中",
+      "detail": ""
+    },
+    {
+      "group": "AC4",
+      "name": "公开来源数量",
+      "passed": true,
+      "measured": "24 条",
+      "required": ">= 8 条",
+      "detail": ""
+    },
+    {
+      "group": "AC4",
+      "name": "编号唯一",
+      "passed": true,
+      "measured": "24 个",
+      "required": "与条数一致",
+      "detail": ""
+    },
+    {
+      "group": "AC4",
+      "name": "每条有可解析的访问日期",
+      "passed": true,
+      "measured": "24/24",
+      "required": "ISO 日期",
+      "detail": ""
+    },
+    {
+      "group": "AC4",
+      "name": "访问日期不在未来",
+      "passed": true,
+      "measured": "24/24",
+      "required": "全部",
+      "detail": ""
+    },
+    {
+      "group": "AC4",
+      "name": "全部使用 https 链接",
+      "passed": true,
+      "measured": "24/24",
+      "required": "全部",
+      "detail": ""
+    },
+    {
+      "group": "AC4",
+      "name": "链接不重复",
+      "passed": true,
+      "measured": "0 个重复",
+      "required": "0",
+      "detail": ""
+    },
+    {
+      "group": "AC4",
+      "name": "链接来自官方域名",
+      "passed": true,
+      "measured": "24/24",
+      "required": "notion.com/feishu.cn/support.atlassian.com",
+      "detail": ""
+    },
+    {
+      "group": "AC4",
+      "name": "每款工具至少 2 条来源",
+      "passed": true,
+      "measured": "Notion:8、飞书知识库:7、Confluence:9",
+      "required": "每款 >= 2",
+      "detail": "不足:"
+    },
+    {
+      "group": "AC4",
+      "name": "每条登记支持的事实点",
+      "passed": true,
+      "measured": "24/24",
+      "required": "全部",
+      "detail": ""
+    },
+    {
+      "group": "AC4",
+      "name": "可借鉴点数量",
+      "passed": true,
+      "measured": "7 条",
+      "required": ">= 5 条",
+      "detail": ""
+    },
+    {
+      "group": "AC4",
+      "name": "可借鉴点证据可解析",
+      "passed": true,
+      "measured": "7/7",
+      "required": "全部",
+      "detail": ""
+    },
+    {
+      "group": "AC4",
+      "name": "不适用点数量",
+      "passed": true,
+      "measured": "4 条",
+      "required": ">= 3 条",
+      "detail": ""
+    },
+    {
+      "group": "AC4",
+      "name": "矩阵引用编号全部可解析",
+      "passed": true,
+      "measured": "12/12",
+      "required": "全部",
+      "detail": ""
+    },
+    {
+      "group": "AC4",
+      "name": "CSV 行数与登记一致",
+      "passed": true,
+      "measured": "24 行数据",
+      "required": "24 行",
+      "detail": ""
+    },
+    {
+      "group": "AC4",
+      "name": "CSV 表头含访问日期",
+      "passed": true,
+      "measured": "id",
+      "required": "含 accessed_on",
+      "detail": ""
+    },
+    {
+      "group": "DOC",
+      "name": "研究备忘录存在",
+      "passed": true,
+      "measured": "memo.md",
+      "required": "docs/memo.md",
+      "detail": ""
+    },
+    {
+      "group": "DOC",
+      "name": "备忘录字数",
+      "passed": true,
+      "measured": "3145 字",
+      "required": "3000-5000 字",
+      "detail": ""
+    },
+    {
+      "group": "DOC",
+      "name": "备忘录五段齐全",
+      "passed": true,
+      "measured": "5/5",
+      "required": "全部",
+      "detail": "缺:"
+    },
+    {
+      "group": "DOC",
+      "name": "备忘录声明来源访问日期",
+      "passed": true,
+      "measured": "含 2026-12-14",
+      "required": "含访问日期",
+      "detail": ""
+    },
+    {
+      "group": "DOC",
+      "name": "README 存在",
+      "passed": true,
+      "measured": "README.md",
+      "required": "README.md",
+      "detail": ""
+    },
+    {
+      "group": "DOC",
+      "name": "README 含渲染命令",
+      "passed": true,
+      "measured": "命中",
+      "required": "命中",
+      "detail": ""
+    },
+    {
+      "group": "DOC",
+      "name": "README 含自检命令",
+      "passed": true,
+      "measured": "命中",
+      "required": "命中",
+      "detail": ""
+    },
+    {
+      "group": "DOC",
+      "name": "README 含测试命令",
+      "passed": true,
+      "measured": "命中",
+      "required": "命中",
+      "detail": ""
+    },
+    {
+      "group": "DOC",
+      "name": "生成文件存在：permission-model.md",
+      "passed": true,
+      "measured": "存在",
+      "required": "存在",
+      "detail": ""
+    },
+    {
+      "group": "DOC",
+      "name": "生成文件存在：permission-matrix.csv",
+      "passed": true,
+      "measured": "存在",
+      "required": "存在",
+      "detail": ""
+    },
+    {
+      "group": "DOC",
+      "name": "生成文件存在：sop-standard-structure.md",
+      "passed": true,
+      "measured": "存在",
+      "required": "存在",
+      "detail": ""
+    },
+    {
+      "group": "DOC",
+      "name": "生成文件存在：sop-example.md",
+      "passed": true,
+      "measured": "存在",
+      "required": "存在",
+      "detail": ""
+    },
+    {
+      "group": "DOC",
+      "name": "生成文件存在：ai-qa-mechanism.md",
+      "passed": true,
+      "measured": "存在",
+      "required": "存在",
+      "detail": ""
+    },
+    {
+      "group": "DOC",
+      "name": "生成文件存在：sources.md",
+      "passed": true,
+      "measured": "存在",
+      "required": "存在",
+      "detail": ""
+    },
+    {
+      "group": "DOC",
+      "name": "生成文件存在：sources.csv",
+      "passed": true,
+      "measured": "存在",
+      "required": "存在",
+      "detail": ""
+    },
+    {
+      "group": "DOC",
+      "name": "生成文件存在：borrowable-points.md",
+      "passed": true,
+      "measured": "存在",
+      "required": "存在",
+      "detail": ""
+    },
+    {
+      "group": "SYNC",
+      "name": "与数据一致：permission-model.md",
+      "passed": true,
+      "measured": "一致",
+      "required": "与渲染结果一致",
+      "detail": ""
+    },
+    {
+      "group": "SYNC",
+      "name": "UTF-8 无 BOM：permission-model.md",
+      "passed": true,
+      "measured": "无 BOM",
+      "required": "无 BOM",
+      "detail": ""
+    },
+    {
+      "group": "SYNC",
+      "name": "与数据一致：permission-matrix.csv",
+      "passed": true,
+      "measured": "一致",
+      "required": "与渲染结果一致",
+      "detail": ""
+    },
+    {
+      "group": "SYNC",
+      "name": "UTF-8 无 BOM：permission-matrix.csv",
+      "passed": true,
+      "measured": "无 BOM",
+      "required": "无 BOM",
+      "detail": ""
+    },
+    {
+      "group": "SYNC",
+      "name": "与数据一致：sop-standard-structure.md",
+      "passed": true,
+      "measured": "一致",
+      "required": "与渲染结果一致",
+      "detail": ""
+    },
+    {
+      "group": "SYNC",
+      "name": "UTF-8 无 BOM：sop-standard-structure.md",
+      "passed": true,
+      "measured": "无 BOM",
+      "required": "无 BOM",
+      "detail": ""
+    },
+    {
+      "group": "SYNC",
+      "name": "与数据一致：sop-example.md",
+      "passed": true,
+      "measured": "一致",
+      "required": "与渲染结果一致",
+      "detail": ""
+    },
+    {
+      "group": "SYNC",
+      "name": "UTF-8 无 BOM：sop-example.md",
+      "passed": true,
+      "measured": "无 BOM",
+      "required": "无 BOM",
+      "detail": ""
+    },
+    {
+      "group": "SYNC",
+      "name": "与数据一致：ai-qa-mechanism.md",
+      "passed": true,
+      "measured": "一致",
+      "required": "与渲染结果一致",
+      "detail": ""
+    },
+    {
+      "group": "SYNC",
+      "name": "UTF-8 无 BOM：ai-qa-mechanism.md",
+      "passed": true,
+      "measured": "无 BOM",
+      "required": "无 BOM",
+      "detail": ""
+    },
+    {
+      "group": "SYNC",
+      "name": "与数据一致：sources.md",
+      "passed": true,
+      "measured": "一致",
+      "required": "与渲染结果一致",
+      "detail": ""
+    },
+    {
+      "group": "SYNC",
+      "name": "UTF-8 无 BOM：sources.md",
+      "passed": true,
+      "measured": "无 BOM",
+      "required": "无 BOM",
+      "detail": ""
+    },
+    {
+      "group": "SYNC",
+      "name": "与数据一致：sources.csv",
+      "passed": true,
+      "measured": "一致",
+      "required": "与渲染结果一致",
+      "detail": ""
+    },
+    {
+      "group": "SYNC",
+      "name": "UTF-8 无 BOM：sources.csv",
+      "passed": true,
+      "measured": "无 BOM",
+      "required": "无 BOM",
+      "detail": ""
+    },
+    {
+      "group": "SYNC",
+      "name": "与数据一致：borrowable-points.md",
+      "passed": true,
+      "measured": "一致",
+      "required": "与渲染结果一致",
+      "detail": ""
+    },
+    {
+      "group": "SYNC",
+      "name": "UTF-8 无 BOM：borrowable-points.md",
+      "passed": true,
+      "measured": "无 BOM",
+      "required": "无 BOM",
+      "detail": ""
+    },
+    {
+      "group": "HYG",
+      "name": "扫描文件数",
+      "passed": true,
+      "measured": "32 个",
+      "required": "> 0",
+      "detail": ""
+    },
+    {
+      "group": "HYG",
+      "name": "未出现本机路径/内网地址/裸 IP",
+      "passed": true,
+      "measured": "0 处",
+      "required": "0 处",
+      "detail": ""
+    }
+  ]
+}
